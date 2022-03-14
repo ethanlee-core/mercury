@@ -14,6 +14,7 @@ services:
             - ./docker/nginx:/etc/nginx/conf.d
         depends_on: 
             - mercury
+        command: "/bin/sh -c 'nginx -g \"daemon off;\"'"
     mercury:
         restart: unless-stopped
         build:
