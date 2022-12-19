@@ -8,7 +8,7 @@ from .manager import add_widget, get_widget, get_widget_by_index, widget_index_e
 
 class Slider:
     def __init__(
-        self, value=0, min_value=0, max_value=10, label="", step=1, model_id=""
+        self, value=0, min_value=0, max_value=10, label="", step=1
     ):
         if widget_index_exists():
             self.slider = get_widget_by_index()
